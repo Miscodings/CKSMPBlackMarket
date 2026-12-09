@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.249-stable")
 
     compileOnly("com.github.MilkBowl:VaultAPI:1.7.1")
     compileOnly("me.clip:placeholderapi:2.12.2")
@@ -25,7 +25,7 @@ dependencies {
     compileOnly("com.crescentkingdom:CKSMPCore:1.0.0")
     compileOnly("com.crescentkingdom:CKSMPItems:1.0.0")
 
-    testImplementation("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
+    testImplementation("io.papermc.paper:paper-api:26.3.build.249-stable")
     testImplementation("com.crescentkingdom:CKSMPCore:1.0.0")
     testImplementation("me.clip:placeholderapi:2.12.2")
     testImplementation(platform("org.junit:junit-bom:5.11.4"))
